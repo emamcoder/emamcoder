@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+ 💫 About Me<br><br>Hi 👋, I’m **Emamul Hasan**, a passionate **Full Stack Developer** with 9+ years of experience in designing, developing, and delivering high-quality software solutions. I enjoy solving complex problems, writing clean and maintainable code, and building scalable applications that make an impact.<br><br>- 🔭 Currently working as **Senior Software Engineer at SolarWinds**<br>- 🌱 Experienced in **.NET, .NET Core, ReactJS, ASP.NET, REST APIs**<br>- 💡 Strong background in both **backend and frontend development**<br>- 👨‍💻 Love collaborating, mentoring, and learning new technologies<br>- 📍 Based in **Bangalore, India**<br><br>---<br><br> 💼 Professional Experience<br><br>**Senior Software Engineer – SolarWinds**  <br>- Designing and developing desktop and web ARM solutions  <br>- Leading features end-to-end and mentoring team members  <br>- Collaborating with cross-functional teams in Agile environments  <br><br>**Consultant – Luxoft**  <br>- Developed custom **Fenergo KYC framework**  <br>- Worked on onboarding solutions using **.NET & ReactJS**<br><br>Previously worked at **HealthAsyst**, **Emids Technology**, and **Noesys Software**, contributing to enterprise-level applications across domains.<br><br>---<br><br> 🛠️ Tech Stack<br><br>**Backend:**  <br>- ASP.NET, .NET Core, MVC, REST APIs  <br><br>**Frontend:**  <br>- ReactJS, JavaScript, HTML, CSS, jQuery  <br><br>**Database:**  <br>- Microsoft SQL Server  <br><br>**Tools & Practices:**  <br>- Git, Azure DevOps, CI/CD, Agile, JIRA<br><br>---<br><br> 🎯 Interests<br><br>- Writing clean, efficient, and scalable code  <br>- Solving real-world engineering problems  <br>- Learning new technologies  <br>- Knowledge sharing & mentoring<br><br>---<br><br> 📫 Contact Me<br><br>- 📧 Email: **emamcoder@gmail.com**<br>- 📞 Phone: **+91-9835395087**<br>- 🌐 Portfolio: **https://emamcoder.netlify.app/**<br><br>Let’s connect and build something awesome 🚀<br>
 
-<!--
-**emamcoder/emamcoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/emam_ul) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/emamul-hasan-5b0a1525) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/14087633) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@emamulhasan) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![TeamCity](https://img.shields.io/badge/teamcity-000000.svg?style=for-the-badge&logo=teamcity&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=emamcoder&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=emamcoder&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=emamcoder&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=emamcoder&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
