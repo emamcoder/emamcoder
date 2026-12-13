@@ -154,6 +154,6 @@ I'm happy to talk about **engineering leadership**, **.NET**, **React** and **AI
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
 
-![Profile views](https://visitcount.itsvg.in/api?id=emamcoder&icon=0&color=0)
+![Profile views](https://komarev.com/ghpvc/?username=emamcoder&color=2c5364&style=for-the-badge)
 
 </div>
