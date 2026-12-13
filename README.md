@@ -132,7 +132,7 @@ Today I lead a team of **4 developers and 2 QA engineers**, work on **Google Clo
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=emamcoder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emamcoder&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=emamcoder&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=emamcoder&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
